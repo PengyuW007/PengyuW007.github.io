@@ -23,26 +23,20 @@ The website was developed using pure frontend technologies without external fram
 
 ## Download & Clone
 
-Clone the repository:
-````
-git clone https://github.com/PengyuW007/pengyu.github.io.git
-````
-Open the project in WebStorm or any IDE.
+```sh
+git clone https://github.com/PengyuW007/PengyuW007.github.io.git
+cd PengyuW007.github.io
+```
 
 ## Running Locally
 
-Since this is a static frontend website, simply open:
-````
-index.html
-````
-in your browser.
+The site has no build step. With Python 3 installed, start a local server from the repository root.
 
-Recommended:
+```sh
+python -m http.server 8000
+```
 
-- WebStorm Live Server
-- VSCode Live Server
-- Local HTTP Server
-
+Open [http://localhost:8000](http://localhost:8000) in your browser.
 
 ## Technologies Used
 
@@ -66,34 +60,40 @@ Recommended:
 ## Project Structure
 
 ```text
-pengyu.github.io/
-│
+PengyuW007.github.io/
+├── AGENTS.md
+├── README.md
 ├── index.html
-│
-├── src/
-│   └── main/
-│       ├── assets/
-│       │   ├── drawable/
-│       │   ├── logo/
-│       │   └── images/
-│       │
-│       └── res/
-│           ├── css/
-│           ├── js/
-│           └── layout/
-│
-└── README.md
+└── src/
+    └── main/
+        ├── assets/
+        │   └── drawable/
+        ├── js/
+        └── res/
+            ├── css/
+            └── layout/
 ```
+
+## Contributing
+
+Every new request or change, including documentation updates, starts on a dedicated branch from the latest `origin/main` and is merged into `main` through a GitHub pull request (PR). Direct commits and pushes to `main` are prohibited.
+
+1. Fetch the latest branches and create a work branch. Replace `docs/update-readme` with a name that describes your change.
+
+   ```sh
+   git fetch origin
+   git switch --no-track -c docs/update-readme origin/main
+   ```
+
+2. Make and verify your change, then commit it and push the work branch with `git push -u origin HEAD`.
+3. Open a GitHub PR with `main` as the base and your work branch as the head. Describe what changed and how you verified it.
+4. Merge through the PR after any required reviews and checks pass. Fetch `origin` again before starting the next request.
+
+See [AGENTS.md](AGENTS.md) for repository instructions for coding agents.
 
 ## Deployment
 
-This website is deployed using GitHub Pages.
-
-Deployment is automatically handled through:
-
-````
-GitHub Repository → GitHub Pages
-````
+The live site is hosted on GitHub Pages. Its publishing source is configured in the repository's Pages settings.
 
 ## Author
 
