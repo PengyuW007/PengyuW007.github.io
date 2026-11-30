@@ -30,13 +30,16 @@ cd PengyuW007.github.io
 
 ## Running Locally
 
-The site has no build step. With Python 3 installed, start a local server from the repository root.
+GitHub Pages uses Jekyll to publish the files in `src/main/res/layout/` at short URLs such as `/home` and `/about`. With Ruby and Bundler installed, run these commands from the repository root.
+
+On Windows, use RubyInstaller with Devkit so Bundler can compile native gems.
 
 ```sh
-python -m http.server 8000
+bundle install
+bundle exec jekyll serve
 ```
 
-Open [http://localhost:8000](http://localhost:8000) in your browser.
+Open [http://localhost:4000](http://localhost:4000) in your browser.
 
 ## Technologies Used
 

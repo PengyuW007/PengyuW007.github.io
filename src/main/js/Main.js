@@ -33,12 +33,17 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
     function enterHome() {
-        window.location.href = "src/main/res/layout/HomeActivity.html";
+        window.location.href = "/home";
     }
 
     introPage.addEventListener("mousemove", moveIntroElements);
     introPage.addEventListener("mouseleave", resetIntroElements);
 
-    document.addEventListener("click", enterHome);
-    document.addEventListener("keydown", enterHome);
+    introPage.addEventListener("click", enterHome);
+    document.addEventListener("keydown", function (event) {
+        const isExploreKey = event.key === "Enter" || event.key.length === 1;
+        if (isExploreKey && !event.ctrlKey && !event.metaKey && !event.altKey && !event.target.closest("a")) {
+            enterHome();
+        }
+    });
 });
